@@ -4,7 +4,7 @@ import numpy as np
 import base64
 
 # API endpoint
-url = 'http://127.0.0.1:5000/detect-drowsiness'
+url = 'https://drowsiness-service-189935831356.asia-southeast2.run.app/detect-drowsiness'
 
 # Read an image and convert to base64
 image_path = 'drowsy 3.jpg'
