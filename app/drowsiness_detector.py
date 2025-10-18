@@ -84,7 +84,7 @@ class DrowsinessDetector:
 
             # Update counter dan generate alert untuk kantuk
             if is_eye_drowsy:
-                self.drowsy_counter += 1
+                self.eye_drowsy_counter += 1
                 if self.eye_drowsy_counter >= self.frame_threshold:
                     if current_time - self.last_eye_drowsy_alert > self.alert_cooldown:
                         alerts.append({

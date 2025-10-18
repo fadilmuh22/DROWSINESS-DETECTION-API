@@ -28,9 +28,8 @@ RUN pip install --no-cache-dir -r requirements.txt
 # Install dlib (membutuhkan cmake)
 RUN pip install dlib
 
-# Unduh shape predictor file
-RUN curl -o shape_predictor_68_face_landmarks.dat \
-    https://github.com/italojs/facial-landmarks-recognition/blob/master/shape_predictor_68_face_landmarks.dat
+# Copy shape predictor file
+COPY shape_predictor_68_face_landmarks.dat .
 
 # Copy aplikasi
 COPY app/ .
