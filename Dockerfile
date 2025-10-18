@@ -1,5 +1,5 @@
 # Gunakan base image Python resmi
-FROM python:3.9-slim-buster
+FROM python:3.9-slim-bullseye
 
 # Install system dependencies untuk OpenCV, dlib, dan curl
 RUN apt-get update && apt-get install -y \
